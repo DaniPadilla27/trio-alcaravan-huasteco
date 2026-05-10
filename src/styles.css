@@ -1,3 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
-
+/* Global styles */
 @import 'tailwindcss';
+
+@theme inline {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  
+  --color-background: #0a0a0a;
+  --color-foreground: #ffffff;
+  --color-muted: #a1a1aa;
+  --color-muted-foreground: #71717a;
+  --color-primary: #c9a227;
+  --color-primary-foreground: #0a0a0a;
+  --color-card: #141414;
+  --color-card-foreground: #ffffff;
+  --color-border: #27272a;
+  --color-accent: #25d366;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
